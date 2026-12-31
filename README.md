@@ -5,6 +5,8 @@
 
 **Building Reliable Software Solutions**
 
+![Profile Views](https://komarev.com/ghpvc/?username=Ashiqulislam171&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
+
 [![GitHub](https://img.shields.io/badge/GitHub-Ashiqulislam171-181717?style=for-the-badge&logo=github)](https://github.com/Ashiqulislam171)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/asiqul-islam-ridoy/)
 
@@ -181,6 +183,7 @@ C# · ASP.NET Core MVC · Entity Framework Core · PostgreSQL
 <h3>🔢 LCM REST API</h3>
 
 <b>ASP.NET Core REST API</b>
+
 A REST API application developed to calculate the Least Common Multiple of two numbers.
 
 <b>✨ Key Features</b>
@@ -205,6 +208,7 @@ C# · ASP.NET Core · REST API
 <td width="50%" valign="top">
 
 <h3>🎮 RPS Arena</h3>
+
 <b>Rock Paper Scissors Game</b>
 
 An interactive Rock Paper Scissors game featuring customizable settings and player-versus-computer gameplay.
