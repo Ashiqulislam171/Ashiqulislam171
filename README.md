@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Asiqul Islam
 
-### Junior .NET Developer | C# | ASP.NET Core | REST API
+### 💻 Junior .NET Developer | C# | ASP.NET Core | REST API
 
 **Building Reliable Software Solutions**
 
@@ -15,15 +15,48 @@
 
 ---
 
-## 👨‍💻 About Me
+<h2 align="center">👨‍💻 About Me</h2>
 
-I'm a Computer Science and Engineering student at **Daffodil International University**, passionate about software development and backend engineering.
+<div align="center">
 
-- 💻 Interested in C# and ASP.NET Core development.
-- 🚀 Building practical web applications and REST APIs.
-- 🗄️ Working with PostgreSQL and relational databases.
-- 🌱 Continuously improving my software development skills.
-- 🎯 Career Goal: Junior .NET Developer.
+### Hello! I'm Asiqul Islam 👋
+
+<p>
+An aspiring <b>Junior .NET Developer</b> passionate about building
+reliable, scalable and user-friendly software solutions.
+</p>
+
+<p>
+I enjoy solving technical problems, developing practical applications
+and continuously improving my software engineering skills.
+</p>
+
+</div>
+
+<table>
+<tr>
+<td align="center" width="25%">
+🎓<br>
+<b>Education</b><br>
+<sub>BSc in CSE<br>Daffodil International University</sub>
+</td>
+<td align="center" width="25%">
+💻<br>
+<b>Development Focus</b><br>
+<sub>C# · ASP.NET Core<br>REST API · PostgreSQL</sub>
+</td>
+<td align="center" width="25%">
+🚀<br>
+<b>Interests</b><br>
+<sub>Backend Engineering<br>Web Development</sub>
+</td>
+<td align="center" width="25%">
+🎯<br>
+<b>Career Goal</b><br>
+<sub>Junior .NET Developer<br>Remote & On-site</sub>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -55,70 +88,111 @@ I'm a Computer Science and Engineering student at **Daffodil International Unive
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">🚀 Featured Projects</h2>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎬 CineVerse
+<h3>🎬 CineVerse</h3>
 
-Movie Showcase Platform
+<b>Modern Movie Showcase Platform</b>
 
-- Dynamic movie generation
+A dynamic movie browsing platform featuring regional content, seed-based data generation and interactive features.
+
+<b>✨ Key Features</b>
+
+- Dynamic movie data generation
 - Multiple regional content
-- Pagination and interactive features
+- Interactive movie browsing
+- Pagination and review features
 
-**Tech:** Next.js, React, TypeScript
+<b>🛠 Technologies</b>
+
+Next.js · React · TypeScript · JavaScript
 
 </td>
-<td width="50%">
 
-### 👥 User Management System
+<td width="50%" valign="top">
 
-ASP.NET Core MVC Application
+<h3>👥 User Management System</h3>
 
-- User authentication
+<b>ASP.NET Core MVC Application</b>
+
+A user management application with authentication, email verification and administrative controls.
+
+<b>✨ Key Features</b>
+
+- User registration and authentication
 - Email confirmation
-- User administration
-- PostgreSQL integration
+- User status management
+- PostgreSQL database integration
 
-**Tech:** C#, ASP.NET Core, PostgreSQL
+<b>🛠 Technologies</b>
 
-[View Project](https://github.com/Ashiqulislam171/Task5UserManagement)
+C# · ASP.NET Core MVC · Entity Framework Core · PostgreSQL
+
+<br>
+
+<a href="https://github.com/Ashiqulislam171/Task5UserManagement">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔢 LCM REST API
+<h3>🔢 LCM REST API</h3>
 
-REST API Application
+<b>ASP.NET Core REST API</b>
 
-- LCM calculation
-- API endpoint implementation
+A REST API application developed to calculate the Least Common Multiple of two numbers.
+
+<b>✨ Key Features</b>
+
+- RESTful API endpoint
 - Input parameter handling
+- Mathematical computation
+- API deployment and testing
 
-**Tech:** C#, ASP.NET Core
+<b>🛠 Technologies</b>
 
-[View Project](https://github.com/Ashiqulislam171/Task3LcmApi)
+C# · ASP.NET Core · REST API
+
+<br>
+
+<a href="https://github.com/Ashiqulislam171/Task3LcmApi">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
 </td>
-<td width="50%">
 
-### 🎮 RPS Arena
+<td width="50%" valign="top">
 
-Rock Paper Scissors Game
+<h3>🎮 RPS Arena</h3>
+
+<b>Rock Paper Scissors Game</b>
+
+An interactive Rock Paper Scissors game featuring customizable settings and player-versus-computer gameplay.
+
+<b>✨ Key Features</b>
 
 - Custom game settings
-- Player vs Computer
+- Player versus computer
 - Game logic implementation
+- Interactive gameplay
 
-**Tech:** C#, ASP.NET Core
+<b>🛠 Technologies</b>
 
-[View Project](https://github.com/Ashiqulislam171/Task4Game)
+C# · ASP.NET Core · JavaScript
+
+<br>
+
+<a href="https://github.com/Ashiqulislam171/Task4Game">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
 </td>
 </tr>
@@ -158,7 +232,7 @@ Bachelor of Science in Computer Science and Engineering
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Ashiqulislam171)
 
-**Thanks for visiting my profile!**
+### Thanks for visiting my profile! 👋
 
 ⭐ Feel free to explore my repositories.
 
