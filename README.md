@@ -1,92 +1,142 @@
+<div align="center">
+
 # 👋 Hi, I'm Asiqul Islam
 
-### 💻 Junior .NET Developer | C# | ASP.NET Core | Software Development
+### Junior .NET Developer | C# | ASP.NET Core | REST API
 
-🎓 CSE Student at Daffodil International University
+**Building Reliable Software Solutions**
 
-🚀 Passionate about building reliable software solutions and modern web applications.
+[![GitHub](https://img.shields.io/badge/GitHub-Ashiqulislam171-181717?style=for-the-badge&logo=github)](https://github.com/Ashiqulislam171)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/asiqul-islam-ridoy/)
+
+📍 Bangladesh | 🌐 Open to Remote & On-site Opportunities
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🔭 Working on practical Software Development Projects.
-- 🌱 Learning and improving ASP.NET Core and Backend Development.
-- 💡 Interested in REST APIs and Database Management.
-- 🎯 Aspiring Junior .NET Developer.
-- 🤝 Open to Remote and On-site Opportunities.
+I'm a Computer Science and Engineering student at **Daffodil International University**, passionate about software development and backend engineering.
+
+- 💻 Interested in C# and ASP.NET Core development.
+- 🚀 Building practical web applications and REST APIs.
+- 🗄️ Working with PostgreSQL and relational databases.
+- 🌱 Continuously improving my software development skills.
+- 🎯 Career Goal: Junior .NET Developer.
 
 ---
 
-## 🛠️ My Technical Skills
+## 🛠️ Technical Skills
 
-### Programming Languages
+<div align="center">
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### 💻 Programming Languages
 
-### Backend Development
+<img src="https://skillicons.dev/icons?i=cs,java,js" />
 
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+### ⚙️ Backend Development
 
-### Frontend Development
+<img src="https://skillicons.dev/icons?i=dotnet" />
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge" />
 
-### Database & Tools
+### 🎨 Frontend Development
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,ts" />
+
+### 🗄️ Database & Tools
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,visualstudio" />
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
+<table>
+<tr>
+<td width="50%">
+
 ### 🎬 CineVerse
+
 Movie Showcase Platform
 
-**Technologies:** Next.js | React | TypeScript | JavaScript
+- Dynamic movie generation
+- Multiple regional content
+- Pagination and interactive features
+
+**Tech:** Next.js, React, TypeScript
+
+</td>
+<td width="50%">
 
 ### 👥 User Management System
 
-User authentication, email verification and user administration.
+ASP.NET Core MVC Application
 
-**Technologies:** ASP.NET Core MVC | C# | PostgreSQL | Entity Framework Core
+- User authentication
+- Email confirmation
+- User administration
+- PostgreSQL integration
 
-[View Repository](https://github.com/Ashiqulislam171/Task5UserManagement)
+**Tech:** C#, ASP.NET Core, PostgreSQL
+
+[View Project](https://github.com/Ashiqulislam171/Task5UserManagement)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
 
 ### 🔢 LCM REST API
 
-REST API for calculating the Least Common Multiple of two numbers.
+REST API Application
 
-**Technologies:** ASP.NET Core | C# | REST API
+- LCM calculation
+- API endpoint implementation
+- Input parameter handling
 
-[View Repository](https://github.com/Ashiqulislam171/Task3LcmApi)
+**Tech:** C#, ASP.NET Core
+
+[View Project](https://github.com/Ashiqulislam171/Task3LcmApi)
+
+</td>
+<td width="50%">
 
 ### 🎮 RPS Arena
 
-Rock Paper Scissors game application.
+Rock Paper Scissors Game
 
-**Technologies:** ASP.NET Core | C# | JavaScript
+- Custom game settings
+- Player vs Computer
+- Game logic implementation
 
-[View Repository](https://github.com/Ashiqulislam171/Task4Game)
+**Tech:** C#, ASP.NET Core
+
+[View Project](https://github.com/Ashiqulislam171/Task4Game)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ashiqulislam171&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashiqulislam171&layout=compact&theme=tokyonight&hide_border=true)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ashiqulislam171&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashiqulislam171&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ashiqulislam171&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
@@ -100,12 +150,16 @@ Bachelor of Science in Computer Science and Engineering
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
+
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/asiqul-islam-ridoy/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Ashiqulislam171)
 
----
+**Thanks for visiting my profile!**
 
-⭐ Thanks for visiting my profile!
+⭐ Feel free to explore my repositories.
+
+</div>
