@@ -1,7 +1,6 @@
 <div align="center">
 
 # 👋 Hi, I'm Asiqul Islam
-
 ### 💻 Junior .NET Developer | C# | ASP.NET Core | REST API
 
 **Building Reliable Software Solutions**
@@ -33,27 +32,50 @@ and continuously improving my software engineering skills.
 
 </div>
 
-<table>
+<table width="100%" style="table-layout: fixed; border-collapse: collapse;">
 <tr>
-<td align="center" width="25%">
-🎓<br>
-<b>Education</b><br>
-<sub>BSc in CSE<br>Daffodil International University</sub>
+<td align="center" width="25%" valign="middle" style="padding: 20px 12px;">
+
+### 🎓
+**Education**
+
+BSc in CSE
+
+Daffodil International University
+
 </td>
-<td align="center" width="25%">
-💻<br>
-<b>Development Focus</b><br>
-<sub>C# · ASP.NET Core<br>REST API · PostgreSQL</sub>
+
+<td align="center" width="25%" valign="middle" style="padding: 20px 12px;">
+
+### 💻
+**Development Focus**
+
+C# · ASP.NET Core
+
+REST API · PostgreSQL
+
 </td>
-<td align="center" width="25%">
-🚀<br>
-<b>Interests</b><br>
-<sub>Backend Engineering<br>Web Development</sub>
+
+<td align="center" width="25%" valign="middle" style="padding: 20px 12px;">
+
+### 🚀
+**Interests**
+
+Backend Engineering
+
+Web Development
+
 </td>
-<td align="center" width="25%">
-🎯<br>
-<b>Career Goal</b><br>
-<sub>Junior .NET Developer<br>Remote & On-site</sub>
+
+<td align="center" width="25%" valign="middle" style="padding: 20px 12px;">
+
+### 🎯
+**Career Goal**
+
+Junior .NET Developer
+
+Remote & On-site
+
 </td>
 </tr>
 </table>
@@ -101,7 +123,6 @@ and continuously improving my software engineering skills.
 A dynamic movie browsing platform featuring regional content, seed-based data generation and interactive features.
 
 <b>✨ Key Features</b>
-
 - Dynamic movie data generation
 - Multiple regional content
 - Interactive movie browsing
@@ -122,7 +143,6 @@ Next.js · React · TypeScript · JavaScript
 A user management application with authentication, email verification and administrative controls.
 
 <b>✨ Key Features</b>
-
 - User registration and authentication
 - Email confirmation
 - User status management
@@ -172,7 +192,6 @@ C# · ASP.NET Core · REST API
 <td width="50%" valign="top">
 
 <h3>🎮 RPS Arena</h3>
-
 <b>Rock Paper Scissors Game</b>
 
 An interactive Rock Paper Scissors game featuring customizable settings and player-versus-computer gameplay.
